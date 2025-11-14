@@ -1,3 +1,3 @@
 # DataAnalysis
 Open Source Data Analysis
-## 방통대 오픈소스분석과활용
+## 방통대 오픈소스 기반 데이터 분석 과목을 위한 저장소
